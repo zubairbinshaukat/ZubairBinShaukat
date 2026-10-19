@@ -7,7 +7,7 @@
 <br/>
 
 <a href="https://zubyr.dev"><img src="https://img.shields.io/badge/Portfolio-zubyr.dev-7C5CFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-<a href="mailto:zubairbinshaukat4455@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-00E5A0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="mailto:thedevzubair@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-00E5A0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <img src="https://img.shields.io/badge/Lahore,%20Pakistan-0A0A0B?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
 
 </div>
